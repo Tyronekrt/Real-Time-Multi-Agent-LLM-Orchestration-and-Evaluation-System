@@ -1,0 +1,53 @@
+# Core LLM and Agent Framework
+langchain==0.1.14
+langchain-community==0.0.38
+langchain-openai==0.1.8
+openai==1.14.0
+
+# FastAPI and Web
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-dotenv==1.0.0
+pydantic==2.6.0
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy==2.0.25
+alembic==1.13.1
+psycopg2-binary==2.9.9
+asyncpg==0.29.0
+
+# Async and Streaming
+aiohttp==3.9.2
+aiofiles==23.2.1
+
+# Data and Utilities
+python-dateutil==2.8.2
+pytz==2024.1
+requests==2.31.0
+httpx==0.25.2
+
+# Logging and Observability
+structlog==24.1.0
+python-json-logger==2.0.7
+
+# Code Execution Sandbox (Safe)
+RestrictedPython==6.2
+
+# Token Counting
+tiktoken==0.5.2
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.2
+pytest-cov==4.1.0
+httpx==0.25.2
+
+# Type checking
+mypy==1.8.0
+types-requests==2.31.0.10
+
+# Dev
+black==24.1.1
+isort==5.13.2
+ruff==0.2.0
