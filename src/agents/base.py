@@ -256,12 +256,14 @@ class RetrievalAgent(BaseAgent):
         context.retrieved_chunks["retrieval_agent"] = all_chunks
         
         # Create claims with citations
-        claims = [\n            Claim(
+        claims = [
+            Claim(
                 text="Result from multi-hop retrieval",
                 confidence=0.85,
                 source_agent=self.agent_id,
                 source_chunks=["chunk_1_1", "chunk_2_1"],
-            )\n        ]
+            )
+        ]
         
         output_text = f"Retrieved {len(chunks_hop1)} chunks in hop 1 and {len(chunks_hop2)} in hop 2"
         
