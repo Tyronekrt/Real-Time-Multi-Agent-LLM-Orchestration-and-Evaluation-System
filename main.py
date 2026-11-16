@@ -15,6 +15,8 @@ from src.utils.logging import StructuredLogger
 from src.core.context_manager import ContextWindowManager
 
 
+import utils.transport
+import utils.session
 async def main():
     """Run a complete pipeline demonstration."""
     
